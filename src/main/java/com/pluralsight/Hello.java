@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.sql.SQLOutput;
+
 public class Hello {
     /*EXERCISE 1
 Create a Java application named MethodPractice.
@@ -41,4 +43,18 @@ r. Call these within a sout to view if your methods work or not. EX.
 System.out.println(isEven(5)); should display false
 
      **/
+    public static void sayHello(){
+        System.out.println("Hello,World");
+    }
+    public static void sayGoodbye(){
+        System.out.println("Goodbye!");
+    }
+    public static void sayGoodMorning(){
+        System.out.println("oodMorning!");
+    }
+    public static void main(String[] args) {
+        sayHello();
+        sayGoodbye();
+        sayGoodMorning();
+    }
 }
